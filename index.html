@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CountryGuess Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- ================= LOGIN ================= -->
+<div id="login">
+  <h1>CountryGuess</h1>
+  <input type="text" id="username" placeholder="Enter your name">
+  <button id="loginBtn">Start</button>
+</div>
+
+<!-- ================= GAME ================= -->
+<div id="app" class="hidden">
+  <div id="header">
+    <span>Points: <span id="points">0</span> ⭐</span>
+    <span>Level: <span id="level">1</span></span>
+    <button id="logoutBtn" class="logout-button">Logout</button>
+  </div>
+
+  <!-- Tabs -->
+  <div id="tabs">
+    <button id="flagsTab" class="tab">Flags</button>
+    <button id="currencyTab" class="tab locked">Currency</button>
+    <button id="capitalTab" class="tab locked">Capital</button>
+    <button id="continentTab" class="tab locked">Continent</button>
+    <button id="factsTab" class="tab locked">Facts</button>
+  </div>
+
+  <!-- Game Area -->
+  <div id="game"></div>
+
+  <!-- Overlay Messages -->
+  <div id="message"></div>
+  <div id="insultMessage"></div>
+  <div id="laugh"><img src="assets/images/cat.png" alt="Cat"></div>
+
+  <!-- Session Complete / Play Again -->
+  <div id="playAgainOverlay" class="hidden">
+    <div id="sessionMessage">Session Complete! You're getting better 🌍</div>
+    <button id="playAgainBtn">Play Again</button>
+    <button id="closePlayAgain">❌</button>
+  </div>
+</div>
+
+<!-- ================= AUDIO ================= -->
+<audio id="bgMusic" src="assets/sounds/BG.mp3" loop></audio>
+<audio id="clickSound" src="assets/sounds/click.mp3"></audio>
+<audio id="correctSound" src="assets/sounds/correct.mp3"></audio>
+<audio id="laughSound" src="assets/sounds/laugh.mp3"></audio>
+
+<script src="data/countries.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
